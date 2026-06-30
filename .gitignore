@@ -25,3 +25,11 @@ mongo_data/
 # Machine Learning Outputs / Local Temporary Backups
 xgboost_content_model.json.tmp
 *.log
+
+# Block generated markdown audit logs explicitly
+seo_routes/seo_audit_delhi_mumbai.md
+*.md
+!README.md
+
+# Block index.html if you want it completely off GitHub
+index.html
