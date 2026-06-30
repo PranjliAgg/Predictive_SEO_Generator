@@ -1,0 +1,27 @@
+# Secrets and Credentials
+config.py
+*.env
+secrets.json
+
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache and Compilation Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.history/
+
+# Database and Storage Artifacts
+*.db
+*.sqlite
+mongo_data/
+
+# Machine Learning Outputs / Local Temporary Backups
+xgboost_content_model.json.tmp
+*.log
